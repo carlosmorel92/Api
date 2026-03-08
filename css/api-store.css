@@ -1,0 +1,11 @@
+.card img{
+    background: white;
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
